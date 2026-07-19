@@ -1,6 +1,5 @@
-## Hi there 👋
 
-## Hi there 👋
+## Hi there  , 
 My name is Freek. I'm a guy who enjoys programming (who would have thought!), playing videogames, producing and listening to music, and taking pictures. Currently working as IT Lead at [Codam Coding College](https://codam.nl/), which is part of the [42 Network](https://en.wikipedia.org/wiki/42_(school)). I also studied there - if you're interested in what the school's curriculum is like, feel free to refer to my submitted work in the [@fbescodam](https://github.com/fbescodam) organization.
 
 
